@@ -5,7 +5,7 @@ outbreaks, displacement, genocide and mass atrocities, prison camps, basic needs
 with its source and an "as of" date. It is built on the shared libraries GlobeCore and AstroCore (git submodules in
 `external/`).
 
-Status: Version 1.0.1, released 26 Nov 2026 (signed installer on the GitHub Releases page; 1.0.0 the same day). How releases are made: `docs/release.md`.
+Status: Version 1.0.2 (latest AstroCore and GlobeCore), December 2026; signed installers are on the GitHub Releases page. How releases are made: `docs/release.md`.
 Public repository: https://github.com/johnovanni/EarthRelief3D (since
 2026-11-22). Plan 2 built the four crisis layers from open, key-free sources: armed conflict (UCDP), food crises (IPC),
 disease outbreaks (WHO) and people forced from home (UNHCR). Plan 3 (2026-11-23) added IPC food-crisis areas, the
